@@ -1,0 +1,3 @@
+test_lkcamp_syscall
+*.o
+*.out
